@@ -1,0 +1,11 @@
+{
+  "id": "exec_from_tmp",
+  "title": "Executable launched from a temporary directory",
+  "description": "Processes running from /tmp, /dev/shm or /var/tmp are a common post-exploitation pattern - dropped payloads often execute from world-writable paths.",
+  "severity": "high",
+  "mitre": "T1059",
+  "event_type": "process",
+  "conditions": [
+    { "field": "image", "op": "regex", "value": "^/(tmp|dev/shm|var/tmp)/" }
+  ]
+}

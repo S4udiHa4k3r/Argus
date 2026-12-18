@@ -1,0 +1,12 @@
+{
+  "id": "shell_from_webserver",
+  "title": "Shell spawned by a web server process",
+  "description": "A web server (nginx, apache, php-fpm) spawning an interactive shell strongly suggests web-shell or RCE activity.",
+  "severity": "critical",
+  "mitre": "T1505.003",
+  "event_type": "process",
+  "conditions": [
+    { "field": "image", "op": "regex", "value": "/(sh|bash|dash|zsh)$" },
+    { "field": "parent_image", "op": "regex", "value": "(nginx|apache2|httpd|php-fpm)" }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "shadow_file_access",
+  "title": "Access to /etc/shadow by a non-system tool",
+  "description": "Reading /etc/shadow is a classic credential-access step. Legitimate access is rare outside PAM and password tools.",
+  "severity": "high",
+  "mitre": "T1003.008",
+  "event_type": "process",
+  "conditions": [
+    { "field": "cmdline", "op": "contains", "value": "/etc/shadow" },
+    { "field": "image", "op": "regex", "value": "/(cat|less|more|cp|dd|head|tail|strings|xxd)$" }
+  ]
+}

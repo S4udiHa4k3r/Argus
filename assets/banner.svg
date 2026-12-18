@@ -1,0 +1,33 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111a2b"/>
+      <stop offset="1" stop-color="#0a0e16"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2dd4bf"/>
+      <stop offset="1" stop-color="#4f7cf7"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="26" fill="url(#bg)"/>
+  <circle cx="1060" cy="60" r="150" fill="#4f7cf7" opacity="0.10"/>
+
+  <!-- eye icon -->
+  <g transform="translate(96,160)">
+    <path d="M-110,0 Q0,-78 110,0 Q0,78 -110,0 Z" fill="none" stroke="url(#acc)"
+          stroke-width="15" stroke-linejoin="round"/>
+    <circle cx="0" cy="0" r="44" fill="url(#acc)"/>
+    <circle cx="0" cy="0" r="21" fill="#0a0e16"/>
+    <circle cx="14" cy="-12" r="9" fill="#e6fbff"/>
+  </g>
+
+  <!-- wordmark -->
+  <text x="268" y="162" font-family="'Segoe UI',Arial,sans-serif" font-size="108"
+        font-weight="800" letter-spacing="10" fill="#e8eef7">ARGUS</text>
+  <rect x="272" y="186" width="160" height="6" rx="3" fill="url(#acc)"/>
+  <text x="274" y="232" font-family="'Courier New',monospace" font-size="27"
+        letter-spacing="3" fill="#5eead4">open-source endpoint detection and response</text>
+  <text x="274" y="270" font-family="'Segoe UI',Arial,sans-serif" font-size="21"
+        fill="#8aa0bd">the hundred-eyed watchman for your fleet</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111a2b"/>
+      <stop offset="1" stop-color="#0b0f18"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2dd4bf"/>
+      <stop offset="1" stop-color="#4f7cf7"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+
+  <!-- eye outline -->
+  <path d="M96,256 Q256,146 416,256 Q256,366 96,256 Z"
+        fill="none" stroke="url(#acc)" stroke-width="20" stroke-linejoin="round"/>
+  <!-- iris -->
+  <circle cx="256" cy="256" r="62" fill="url(#acc)"/>
+  <!-- pupil -->
+  <circle cx="256" cy="256" r="30" fill="#0b0f18"/>
+  <!-- catchlight -->
+  <circle cx="276" cy="238" r="12" fill="#e6fbff"/>
+</svg>

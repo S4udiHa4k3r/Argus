@@ -1,0 +1,11 @@
+{
+  "id": "reverse_shell_indicator",
+  "title": "Reverse-shell command pattern",
+  "description": "Command line matches a well-known reverse-shell one-liner (bash /dev/tcp, nc -e, mkfifo + sh).",
+  "severity": "critical",
+  "mitre": "T1059.004",
+  "event_type": "process",
+  "conditions": [
+    { "field": "cmdline", "op": "regex", "value": "(/dev/tcp/|nc .*-e |mkfifo .*\\| ?/?(bin/)?sh|bash -i)" }
+  ]
+}
